@@ -17,15 +17,15 @@ The first byte always defines the message type. The known message types are:
 | HARDWARE_VERSION | 0x1d | 29
 | INIT_DONE | 0x1e | 30 
 | ROBOT_POSE | 0x30 | 48 | Used both for sending commands as well as communicating status back to listener.
-| RESETTAIL_FAILINFO | 0x32 | 50
+| RESETTAIL_FAILINFO | 0x32 | 50 | Will be raised if a tail flick event is sent without the tail being calibrated.
 | STUCK\_TOF_MSG | 0x40 | 60
 | CASH\_LOG_FINISH | 0x5f | 95 
 | CRASH\_LOG_STRING | 0x60 | 96 | Bytes following 0x60 are ASCII-encoded text
 | DEBUG_INFO | 0x61 | 97
-| BATTERY_VOLTAGE | 0x62 | 98
+| BATTERY_VOLTAGE | 0x62 | 98 | Contains battery voltage information
 | ROBOT_STOPPED | 0x63 | 99
 | RC_STUCK | 0x64 | 100
-| NACK | 0xff | 255
+| NACK | 0xff | 255 | Will be raised if an invalid command is received by Mousr
 
 ## ROBOT_POSE messages
 ROBOT_POSE is the most commonly used message type. It is used both for sending commands to Mousr and receiving accelerometer information.
