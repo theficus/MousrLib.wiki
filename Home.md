@@ -3,8 +3,9 @@ MousrLib is a library meant to facilitate open communication with the Mousr robo
 This project is not approved or endorsed by Petronics. All information is provided as-is with no warranties or guarantees.
 
 Sections:
-* [[Why MousrLib?]]
-* [[Reverse engineering the Mousr protocol]]
+* [[What is Mousr]]
+* [[Why MousrLib]]
+* [[Mousr reverse engineering]]
 * [[Mousr communication]]
 * [[Mousr hardware]]
 * [[Mousr messages]]
