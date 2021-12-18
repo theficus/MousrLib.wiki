@@ -76,7 +76,7 @@ Mousr sends a constant stream of ROBOT_POSE messages to the UART TX characterist
 
 These appear to be sent at a rate of ~5 per second. 
 
-#### ROBOT_POSE TX structure
+## ROBOT_POSE TX structure
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x30
@@ -84,6 +84,7 @@ These appear to be sent at a rate of ~5 per second.
 | 6-9 | Float | Held (-180.0 - 180.0) | Tilt
 | 9-13 | Float | Angle (-180.0 - 180.0) | Degrees from center
 | 14-20 | ?? | Unknown
+
 
 > Example: (1.15&deg; from center, -0.2&deg; tilt, -0.5% acceleration)
 > `0x307b3c0b3fce824a3ebd45933f00030000000000`
