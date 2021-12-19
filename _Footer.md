@@ -1,1 +1,1 @@
-This project is not approved or endorsed by Petronics. 
+This project is not approved or endorsed by Petronics. Any information here is provided as-is with no warranty or guarantees. 
