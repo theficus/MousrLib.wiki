@@ -4,7 +4,7 @@ These appear to be sent at a rate of 1 per second.
 
 On initial examination, it appears that the second byte contains the battery level percent. It is unknown what the other bytes indicate at this time.
 
-### BATTERY_VOLTAGE structure
+# BATTERY_VOLTAGE structure
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x62
