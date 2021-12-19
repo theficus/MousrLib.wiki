@@ -58,7 +58,7 @@ The following commands can be sent to Mousr:
 | TURN_OFF | 0x09 | 9 | Type 1 | Powers off Mousr | Mousr will disconnect from BLE
 | SLEEP | 0x0a | 10 | Type 1 | Mousr goes into standby mode | Mousr will remain connected to BLE
 | CONFIG\_AUTO_MODE | 0x0f | 15 | Type 2 | Configures auto-play mode | Bytes specify various mode attributes.
-| CHIRP | 0x12 | 18 | Type 2 | Mousr makes sound | First 2 bytes are volume level?
+| CHIRP | 0x12 | 18 | Type 2 | Mousr makes sound | 3rd byte contains the sound effect value. The standard "whistle" from the app is 6. There are 28 different [[Mousr chirps]].
 | SOUND_VOLUME | 0x13 | 19 | Type 3 | Sets volume level | First byte is level in percent (0-100 / 0x00-0x64).
 | Flick_SIGNAL | 0x17 | 23 | ?? 
 | Reverse_SIGNAL | 0x18 | 24 | ??
