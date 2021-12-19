@@ -15,3 +15,6 @@ Java decompilation provided information about some of the middleware libraries i
 While only stubs were extracted with IL2CppDumper, it was able to extract enough information to get a much better understanding of the message format by clearly describing the different message types, commands, and other data. Unfortunately this did not reveal much about the TX messages beyond the message types and understanding these has required mostly experimentation through trial and error.
 
 # Firmware analysis
+The device firmware is included with the app bundle conveniently allowing for some analysis.  
+
+Simply running `strings` was adequate to get more information about the [[Mousr hardware]], viewing plaintext function symbols, and plaintext debug logging entries helpful for understanding what may be sent within a [[CRASH_LOG_STRING]] response. 
