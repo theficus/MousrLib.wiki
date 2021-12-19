@@ -1,4 +1,6 @@
-Known strings:
+One or more CRASH_LOG_STRING messages are sent when a [[ROBOT_POSE]] command of debugLog is submitted. The first byte is the message type while the remaining bytes are ASCII-encoded text. 
+
+Known crash log strings from firmware via `strings` command:
 * No Error
 * Calibration Warning Error
 * Min clipped error
