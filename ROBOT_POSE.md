@@ -5,7 +5,7 @@ When sending messages, the message contains 15 bytes.
 
 There are three types of TX ROBOT_POSE message that I've observed:
 * Type 1 has no parameters. These are the simplest commands as most of the bytes are 0's.
-* Type 2 has one Int32 parameter for bytes 2-5
+* Type 2 has ad hoc values for bytes 2-13.
 * Type 3 is used for controlling movement. Bytes 2-13 represent 3 different floating point values.
 
 ## Type 1 structure
@@ -52,7 +52,7 @@ The following commands can be sent to Mousr:
 | SPIN | 0x01 | 1 | Type 3 | Spins Mousr in place. | Only bytes 9-13 ("Angle") are used.
 | [[MOVE]] | 0x02 | 2 | Type 3 | Start movement using specified speed, tilt, and angle | Movement will continue until STOP command is sent, Mousr hits something, or a speed value of 0 is specified.
 | RESET_HEADING | 0x03 | 3 | Type 1 | Resets North to wherever Mousr's head is pointing | "Angle" degrees are based on ths value.
-| GET\_DEBUG_LOG | 0x04 | 4 | Type 1 | Send debug log | Receives [[CRASH\_LOG\_STRING]] message(s) followed by a [[CRASH\_LOG_STOP]] when debug log is finished sending.
+| GET\_DEBUG_LOG | 0x04 | 4 | Type 1 | Send debug log | Receives [[CRASH\_LOG\_STRING]] message(s) followed by a [[CRASH\_LOG_FINISH]] when debug log is finished sending.
 | SPIN_PLAN | 0x05 | 5 | ?? | ??
 | ENTER\_DFU_MODE | 0x08 | 8 | ?? | Enters DFU mode to update device firmware
 | TURN_OFF | 0x09 | 9 | Type 1 | Powers off Mousr | Mousr will disconnect from BLE
