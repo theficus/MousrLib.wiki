@@ -7,7 +7,7 @@ The first byte (0x60) is the message type while the remaining bytes are null-ter
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x60
-| (remaining) | char | ASCII log text (null terminated)
+| 2-20 | char | ASCII log text (null terminated)
 
 > Example (`No crash log.`):
 > 0x604e6f206372617368206c6f672e000000000000
