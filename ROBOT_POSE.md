@@ -50,29 +50,29 @@ The following commands can be sent to Mousr:
 |--------------|-----------|-----------|------|------|----|
 | STOP | 0x00 | 0 | Type 1
 | SPIN | 0x01 | 1 | Type 3 | Spins Mousr in place. | Only bytes 9-13 ("Angle") are used.
-| MOVE | 0x02 | 2 | Type 3 | Start movement using specified speed, tilt, and angle | Movement will continue until STOP command is sent or Mousr hits something.
+| [[MOVE]] | 0x02 | 2 | Type 3 | Start movement using specified speed, tilt, and angle | Movement will continue until STOP command is sent, Mousr hits something, or a speed value of 0 is specified.
 | RESET_HEADING | 0x03 | 3 | Type 1 | Resets North to wherever Mousr's head is pointing | "Angle" degrees are based on ths value.
-| GET\_DEBUG_LOG | 0x04 | 4 | Type 1 | Send debug log | Receives CRASH\_LOG\_STRING message(s) followed by a CRASH\_LOG_STOP when debug log is finished sending.
+| GET\_DEBUG_LOG | 0x04 | 4 | Type 1 | Send debug log | Receives [[CRASH\_LOG\_STRING]] message(s) followed by a [[CRASH\_LOG_STOP]] when debug log is finished sending.
 | SPIN_PLAN | 0x05 | 5 | ?? | ??
 | ENTER\_DFU_MODE | 0x08 | 8 | ?? | Enters DFU mode to update device firmware
 | TURN_OFF | 0x09 | 9 | Type 1 | Powers off Mousr | Mousr will disconnect from BLE
 | SLEEP | 0x0a | 10 | Type 1 | Mousr goes into standby mode | Mousr will remain connected to BLE
-| CONFIG\_AUTO_MODE | 0x0f | 15 | Type 2 | Configures auto-play mode | Bytes specify various mode attributes.
+| [[CONFIG\_AUTO_MODE]] | 0x0f | 15 | Type 2 | Configures auto-play mode | Bytes specify various mode attributes.
 | CHIRP | 0x12 | 18 | Type 2 | Mousr makes sound | 3rd byte contains the sound effect value. The standard "whistle" from the app is 6. There are 28 different [[Mousr chirps]].
-| SOUND_VOLUME | 0x13 | 19 | Type 3 | Sets volume level | First byte is level in percent (0-100 / 0x00-0x64).
+| SOUND_VOLUME | 0x13 | 19 | Type 2 | Sets volume level | First byte is level in percent (0-100 / 0x00-0x64).
 | Flick_SIGNAL | 0x17 | 23 | ?? 
 | Reverse_SIGNAL | 0x18 | 24 | ??
 | Tail\_Calib_SIGNAL | 0x19 | 25 | Type 1 | Perform tail calibration | Tail will move up and down while this happens.
 | Set\_Tail_SIGNAL | 0x1a | 26 | ??
 | INITIALIZE_DEVICE | 0x1c | 28 | ??
 | FLIP_ROBOT | 0x1f | 32 | Type 1 | Flips robot | NOOP unless Mousr is upside down
-| CFG\_DRIVER_ASSIST | 0x29 | 41 | ??
+| [[CFG\_DRIVER_ASSIST]] | 0x29 | 41 | Type 2 | Configures driver assist options
 | TUTORIAL_STEP | 0x2d | 45 | ??
 | CMD\_SET_TIME | 0x2e | 46 | ??
 | INVALID | 0x64 | 100 | ??
 
 # Receiving status from Mousr
-Mousr sends a constant stream of ROBOT_POSE messages to the UART TX characteristic. These messages contain information from Mousr's accelerometer. Unlike the 15 byte RX messages, these TX messages are 20 bytes long.
+Mousr sends a constant stream of ROBOT_POSE messages to the UART TX characteristic. These messages contain information from Mousr's accelerometer. Unlike the 15 byte RX messages, these TX messages are (always?) 20 bytes long.
 
 These appear to be sent at a rate of ~5 per second. 
 
