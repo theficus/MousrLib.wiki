@@ -16,7 +16,7 @@ The first byte always defines the message type. The known message types are:
 | [[FIRMWARE_VERSION]] | 0x1c | 28
 | [[HARDWARE_VERSION]] | 0x1d | 29
 | [[INIT_DONE]] | 0x1e | 30 
-| [[ROBOT_POSE]] | 0x30 | 48 | Used both for sending commands as well as communicating status back to listener.
+| [ROBOT_POSE](https://github.com/theficus/MousrLib/wiki/ROBOT_POSE#receiving-status-from-mousr) | 0x30 | 48 | Used both for sending commands as well as communicating status back to listener.
 | [[RESETTAIL_FAILINFO]] | 0x32 | 50 | Will be raised if a tail flick event is sent without the tail being calibrated.
 | [[STUCK\_TOF_MSG]] | 0x40 | 60
 | [[Unknown Message]] | 0x50 | 80 
