@@ -1,1 +1,1 @@
-A CRASH_LOG_FINISH is sent after the final [[CRASH_LOG_STRING]] message has been sent.
+A CRASH_LOG_FINISH message is sent after the final [[CRASH_LOG_STRING]] message has been sent.
