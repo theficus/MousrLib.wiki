@@ -7,7 +7,7 @@ Messages are all simple byte streams that follow a similar format.
 > * RX messages are typically 20 bytes
 > * TX messages are typically 15 bytes
 
-## Message types
+# Message types
 The first byte always defines the message type. The known message types are:
 
 | Message Type | Value Hex | Value Dec | Note |
