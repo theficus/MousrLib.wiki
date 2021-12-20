@@ -1,4 +1,4 @@
-A NACK message is written when a [ROBOT_POSE](https://github.com/theficus/MousrLib/wiki/ROBOT_POSE#robot_pose-commands-tx  command) is refused by Mousr. 
+A NACK message is written when a [ROBOT_POSE](https://github.com/theficus/MousrLib/wiki/ROBOT_POSE#robot_pose-commands-tx) command is refused by Mousr. 
 
 # NACK structure
 | Byte(s) | Data Type | Value | Note |
