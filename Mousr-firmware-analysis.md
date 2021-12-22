@@ -1,6 +1,7 @@
 Analysis was done by inspecting the DFU version 1.1.4.
 
 # C modules
+```
 ..\..\..\drivers\LSM6DSL.c
 ..\..\..\drivers\i2c0.c
 ..\..\..\hal\ble.c
@@ -13,8 +14,9 @@ Analysis was done by inspecting the DFU version 1.1.4.
 C:\Keil_v5\ARM\Pack\NordicSemiconductor\nRF5_SDK_12.1.0_0d23e2a\components\ble\common\ble_conn_state.c
 C:\Keil_v5\ARM\Pack\NordicSemiconductor\nRF5_SDK_12.1.0_0d23e2a\components\libraries\uart\app_uart_fifo.c
 C:\Keil_v5\ARM\Pack\NordicSemiconductor\nRF5_SDK_12.1.0_0d23e2a\components\softdevice\common\softdevice_handler\softdevice_handler.c
-
+```
 # Function symbols
+```
 10Controller
 12TimeoutEvent
 13DurationParam
@@ -107,3 +109,4 @@ N5Games9AvoidGameE
 N5Games9CrashGameE
 N5Games9IdleParamE
 N5Games9PauseGameE
+```
