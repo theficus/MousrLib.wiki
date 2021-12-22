@@ -17,7 +17,7 @@ While only stubs were extracted with IL2CppDumper, it was able to extract enough
 # Firmware analysis
 The device firmware is included with the app bundle conveniently allowing for some analysis.  
 
-Simply running `strings` was adequate to get more information about the [[Mousr hardware]], viewing plaintext function symbols, and plaintext debug logging entries helpful for understanding what may be sent within a [[CRASH_LOG_STRING]] response. 
+Simply running `strings` was adequate to get more information about the [[Mousr hardware]], viewing plaintext [[function symbols]], and plaintext debug logging entries helpful for understanding what may be sent within a [[CRASH_LOG_STRING]] response. 
 
 # Other sources
 Information about the underlying software and hardware can be found by reviewing the product’s [open source notice](https://www.petronics.io/docs/oss-notices_v1.pdf). 
