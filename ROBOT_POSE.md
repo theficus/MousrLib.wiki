@@ -63,7 +63,7 @@ The following commands can be sent to Mousr:
 | Flick_SIGNAL | 0x17 | 23 | ?? 
 | Reverse_SIGNAL | 0x18 | 24 | ??
 | Tail\_Calib_SIGNAL | 0x19 | 25 | Type 1 | Perform tail calibration | Tail will move up and down while this happens.
-| Set\_Tail_SIGNAL | 0x1a | 26 | ??
+| [[Set\_Tail_SIGNAL]] | 0x1a | 26 | Type 2 | Sets tail mode
 | INITIALIZE_DEVICE | 0x1c | 28 | ??
 | FLIP_ROBOT | 0x1f | 32 | Type 1 | Flips robot | NOOP unless Mousr is upside down
 | [[CFG\_DRIVER_ASSIST]] | 0x29 | 41 | Type 2 | Configures driver assist options
