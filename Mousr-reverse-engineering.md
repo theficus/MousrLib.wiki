@@ -8,11 +8,9 @@ The original Mousr app has been delisted from Google and Apple stores but is sti
 
 The app bundle also contained device firmware which allowed for additional analysis. 
 
-Java decompilation provided information about some of the middleware libraries including some information about the DFU process, but nothing in the way of understanding the messaging. All of the interesting code for this was wrapped into the Unity engine blobs. 
+Java decompilation provided information about some of the middleware libraries including some information about the DFU process, but nothing in the way of understanding the messaging. All of the interesting code for this was wrapped into the Unity engine blobs and libraries. This required deeper analysis than simple Java decompilation.
 
-[IL2CPPDumper](https://github.com/Perfare/Il2CppDumper) was used to extract C# code stubs from the Unity lib.so file, and [Asset Studio](https://github.com/Perfare/AssetStudio) was used to analyze the assets. 
-
-While only stubs were extracted with IL2CppDumper, it was able to extract enough information to get a much better understanding of the message format by clearly describing the different message types, commands, and other data. Unfortunately this did not reveal much about the TX messages beyond the message types and understanding these has required mostly experimentation through trial and error.
+[IL2CPPDumper](https://github.com/Perfare/Il2CppDumper) was used to extract C# code stubs from the Unity libil2cpp.so library and generate further code for deeper Ghidra analysis. The initial extraction of the stubs -- specifically the enums containing the commands and more information about the data structure for the command messages sent by the app was more than adequate to build a working prototype. For deeper understanding of some of the inputs and outputs, Ghidra in combination with IL2CppDumper's Ghidra script generation feature allowed for further code inspection to understand message handling within the Mousr app.
 
 # Firmware analysis
 The device firmware is included with the app bundle conveniently allowing for some analysis.  
