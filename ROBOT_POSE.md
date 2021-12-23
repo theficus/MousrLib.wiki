@@ -80,10 +80,11 @@ These appear to be sent at a rate of ~5 per second.
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x30
-| 2-5 | Float | Speed (0.0-100) | Acceleration
-| 6-9 | Float | Held (-180.0 - 180.0) | Tilt
-| 9-13 | Float | Angle (-180.0 - 180.0) | Degrees from center
-| 14-20 | ?? | Unknown
+| 2-5 | Float | Speed (0.0-100) | Acceleration (unused by Mousr app)
+| 6-9 | Float | Held (-180.0 - 180.0) | Tilt (unused by Mousr app)
+| 9-13 | Float | Angle (-180.0 - 180.0) | Degrees from center (yaw)
+| 14 | Boolean | 1 = flipped
+| 15-20 | ?? | (unused by Mousr app)
 
 
 ### Example: (1.15&deg; from center, -0.2&deg; tilt, -0.5% acceleration)
