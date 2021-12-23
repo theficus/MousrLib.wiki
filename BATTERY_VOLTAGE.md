@@ -10,5 +10,5 @@ On initial examination, it appears that the second byte contains the battery lev
 | 1       | Byte      | Always 0x62
 | 2 | Byte | Percent
 
-## Example (92%?):
+## Example (92%?)
 0x625c000000002015000000000000000000000000
