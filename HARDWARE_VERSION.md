@@ -1,0 +1,1 @@
+HARDWARE_VERSION does not appear to be used in the Mousr app and has not been observed in BLE sniffing.
