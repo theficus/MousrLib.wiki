@@ -1,0 +1,1 @@
+INIT_DONE does not appear to be used in the Mousr app and has not been observed through BLE sniffing.
