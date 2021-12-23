@@ -16,8 +16,8 @@ There are three types of TX ROBOT_POSE message that I've observed:
 | 14 | Byte | Command 
 | 15 | Byte | New command*
 
-> Example: POWER_OFF 
-> `0x300000000000000000000000000900`
+### Example: POWER_OFF 
+> 0x300000000000000000000000000900
 
 ## Type 2 structure
 | Byte(s) | Data Type | Value | Note |
@@ -27,8 +27,8 @@ There are three types of TX ROBOT_POSE message that I've observed:
 | 14 | Byte | Command
 | 15 | Byte | New command*
 
-> Example: SOUND_VOLUME (100%)
-> `0x306400000000000000000000001300`
+### Example: SOUND_VOLUME (100%)
+> 0x306400000000000000000000001300
 
 ## Type 3 structure
 | Byte(s) | Data Type | Value | Note | 
@@ -40,8 +40,8 @@ There are three types of TX ROBOT_POSE message that I've observed:
 | 14 | Byte | Command
 | 15 | Byte | New command*
 
-> Example: MOVE (move 90&deg; from center at 23% acceleration)
-> `0x30bdcd6c3e00000000a40eba420200`
+### Example: MOVE (move 90&deg; from center at 23% acceleration)
+> 0x30bdcd6c3e00000000a40eba420200
 
 ## ROBOT_POSE Commands (TX)
 The following commands can be sent to Mousr:
@@ -86,5 +86,5 @@ These appear to be sent at a rate of ~5 per second.
 | 14-20 | ?? | Unknown
 
 
-> Example: (1.15&deg; from center, -0.2&deg; tilt, -0.5% acceleration)
-> `0x307b3c0b3fce824a3ebd45933f00030000000000`
+### Example: (1.15&deg; from center, -0.2&deg; tilt, -0.5% acceleration)
+> 0x307b3c0b3fce824a3ebd45933f00030000000000
