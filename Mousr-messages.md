@@ -25,5 +25,5 @@ The first byte always defines the message type. The known message types are:
 | [[DEBUG_INFO]] | 0x61 | 97
 | [[BATTERY_VOLTAGE]] | 0x62 | 98 | Contains battery voltage information
 | [[ROBOT_STOPPED]] | 0x63 | 99 | Will be raised when robot stops moving
-| [[RC_STUCK]] | 0x64 | 100
+| [[RC_STUCK]] | 0x64 | 100 | In the Mousr app this event will cause the handset to vibrate
 | [[NACK]] | 0xff | 255 | Will be raised if an invalid command is received by Mousr
