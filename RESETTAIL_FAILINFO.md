@@ -4,5 +4,6 @@ A RESETTAIL_FAILINFO message is sent when the tail cannot be reset
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x40
-| 2 | Byte | If > 0, TOF is dirty
+| 2 | Bool | >= 1 = failed
 | 3-20 | Unused
+
