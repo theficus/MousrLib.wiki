@@ -60,7 +60,7 @@ The following commands can be sent to Mousr:
 | [[CONFIG\_AUTO_MODE]] | 0x0f | 15 | Type 2 | Configures auto-play mode | Bytes specify various mode attributes.
 | CHIRP | 0x12 | 18 | Type 2 | Mousr makes sound | 3rd byte contains the sound effect value. The standard "whistle" from the app is 6. There are 28 different [[Mousr chirps]].
 | SOUND_VOLUME | 0x13 | 19 | Type 2 | Sets volume level | First byte is level in percent (0-100 / 0x00-0x64).
-| Flick_SIGNAL | 0x17 | 23 | ?? 
+| [[Flick_SIGNAL]] | 0x17 | 23 | ?? 
 | Reverse_SIGNAL | 0x18 | 24 | ??
 | Tail\_Calib_SIGNAL | 0x19 | 25 | Type 1 | Perform tail calibration | Tail will move up and down while this happens.
 | [[Set\_Tail_SIGNAL]] | 0x1a | 26 | Type 2 | Sets tail mode
