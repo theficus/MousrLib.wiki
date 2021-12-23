@@ -8,5 +8,5 @@ In the Mousr app, this will cause the handset to vibrate if supported.
 | 1       | Byte      | Always 0x64
 | 2-15 | Ignored
 
-> Example:
+# Example
 > 0x6400000000000000000000000000000000000000
