@@ -1,6 +1,6 @@
-A STUCK_TOF_MESSAGE message is sent when the TOF sensor gets an invalid (dirty) value
+A STUCK_TOF_MSG message is sent when the TOF sensor gets an invalid (dirty) value
 
-# CRASH_LOG_FINISH structure
+# STUCK_TOF_MSG structure
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x40
