@@ -54,7 +54,7 @@ The following commands can be sent to Mousr:
 | RESET_HEADING | 0x03 | 3 | Type 1 | Resets North to wherever Mousr's head is pointing | "Angle" degrees are based on ths value.
 | GET\_DEBUG_LOG | 0x04 | 4 | Type 1 | Send debug log | Receives [[CRASH\_LOG\_STRING]] message(s) followed by a [[CRASH\_LOG_FINISH]] when debug log is finished sending.
 | SPIN_PLAN | 0x05 | 5 | ?? | ??
-| ENTER\_DFU_MODE | 0x08 | 8 | ?? | Enters DFU mode to update device firmware
+| [[ENTER\_DFU_MODE]] | 0x08 | 8 | Type 1 | Enters DFU mode to update device firmware
 | TURN_OFF | 0x09 | 9 | Type 1 | Powers off Mousr | Mousr will disconnect from BLE
 | SLEEP | 0x0a | 10 | Type 1 | Mousr goes into standby mode | Mousr will remain connected to BLE
 | [[CONFIG\_AUTO_MODE]] | 0x0f | 15 | Type 2 | Configures auto-play mode | Bytes specify various mode attributes.
