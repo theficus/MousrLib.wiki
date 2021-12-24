@@ -11,6 +11,6 @@ MOVE instructs Mousr to move in a direction
 | 15 | Byte | Always empty
 
 # Notes
-0 degrees is a "north" heading
+0 degrees of yaw is a "north" heading
 
 To reset heading, send a [[RESET_HEADING]] command
