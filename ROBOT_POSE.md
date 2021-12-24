@@ -30,12 +30,12 @@ There are three types of TX ROBOT_POSE message that I've observed:
 ### Example: SOUND_VOLUME (100%)
 > 0x306400000000000000000000001300
 
-## Type 3 structure
+## Type 3 structure (Movement)
 | Byte(s) | Data Type | Value | Note | 
 |---------|-----------|-------|------|
 | 1 | Byte | Always 0x30
 | 2-5 | Float | Speed (0.0-100) | Acceleration
-| 6-9 | Float | Held (-180.0 - 180.0) | Tilt
+| 6-9 | Float | Held | Is button held?
 | 9-13 | Float | Angle (-180.0 - 180.0) | Degrees from center (yaw)
 | 14 | Byte | Command
 | 15 | Byte | New command*
