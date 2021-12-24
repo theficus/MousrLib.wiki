@@ -1,9 +1,9 @@
 
 |Address|Text|Raw text|
 |-------|----|--------|
-|0001fd90|..\..\..\drivers\LSM6DSL.c|"..\\..\\..\\drivers\\LSM6DSL.c"|
-|000200c4|SYSTEM ERROR|"SYSTEM ERROR\n"|
-|0002047c|SYSTEM ERROR|"SYSTEM ERROR\n"|
+|0001fd90|..\\..\\..\\drivers\\LSM6DSL.c|"..\\\\..\\\\..\\\\drivers\\\\LSM6DSL.c"|
+|000200c4|SYSTEM ERROR|"SYSTEM ERROR\\n"|
+|0002047c|SYSTEM ERROR|"SYSTEM ERROR\\n"|
 |00021c7c|No Error|"No Error"|
 |00021c88|Calibration Warning Error|"Calibration Warning Error"|
 |00021ca4|Min clipped error|"Min clipped error"|
@@ -136,39 +136,39 @@
 |00039e50|avoid|"avoid"|
 |0003a1f4|CrashGame|"CrashGame"|
 |0003a41c|Pause|"Pause"|
-|0003bf47| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
-|0003c577| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
-|0003c5c7| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
-|0003c643| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
+|0003bf47| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|0003c577| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|0003c5c7| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|0003c643| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
 |0003c69f| BLESEND|" BLESEND"|
-|0003cf87| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
-|0003d033| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
+|0003cf87| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|0003d033| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
 |0003d09c|Broker|"Broker"|
 |0003d5c3| Command|" Command"|
-|0003d6f4|..\..\..\hal\ble.c|"..\\..\\..\\hal\\ble.c"|
+|0003d6f4|..\\..\\..\\hal\\ble.c|"..\\\\..\\\\..\\\\hal\\\\ble.c"|
 |0003d8ff| CRASHDETECTOR|" CRASHDETECTOR"|
 |0003df7f| EncHand|" EncHand"|
 |0003eb48|GameTime|"GameTime"|
 |0003f05b| GeofenceTask|" GeofenceTask"|
 |0003fb27| HighAlert|" HighAlert"|
-|0003fb9c|..\..\..\drivers\i2c0.c|"..\\..\\..\\drivers\\i2c0.c"|
-|00041158|..\..\..\init\main.c|"..\\..\\..\\init\\main.c"|
+|0003fb9c|..\\..\\..\\drivers\\i2c0.c|"..\\\\..\\\\..\\\\drivers\\\\i2c0.c"|
+|00041158|..\\..\\..\\init\\main.c|"..\\\\..\\\\..\\\\init\\\\main.c"|
 |00041263| Mixer|" Mixer"|
-|000412bb| ..\..\..\modules\pwr_mgmt.c|" ..\\..\\..\\modules\\pwr_mgmt.c"|
+|000412bb| ..\\..\\..\\modules\\pwr_mgmt.c|" ..\\\\..\\\\..\\\\modules\\\\pwr_mgmt.c"|
 |0004233f| Odometry|" Odometry"|
-|0004249f| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
-|000424db| ..\..\..\hal\ble.c|" ..\\..\\..\\hal\\ble.c"|
-|000431a8|..\..\..\hal\ble.c|"..\\..\\..\\hal\\ble.c"|
-|00043500|..\..\..\hal\ble.c|"..\\..\\..\\hal\\ble.c"|
+|0004249f| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|000424db| ..\\..\\..\\hal\\ble.c|" ..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|000431a8|..\\..\\..\\hal\\ble.c|"..\\\\..\\\\..\\\\hal\\\\ble.c"|
+|00043500|..\\..\\..\\hal\\ble.c|"..\\\\..\\\\..\\\\hal\\\\ble.c"|
 |00043c1b| PoseEst|" PoseEst"|
 |00043c9b| ProxDect|" ProxDect"|
-|000444df| ..\..\..\hal\pushbutton.c|" ..\\..\\..\\hal\\pushbutton.c"|
+|000444df| ..\\..\\..\\hal\\pushbutton.c|" ..\\\\..\\\\..\\\\hal\\\\pushbutton.c"|
 |00044500|DEBOUNCE|"DEBOUNCE"|
 |00044510|ONESEC|"ONESEC"|
 |0004451c|TWOSEC|"TWOSEC"|
 |00044528|TENSEC|"TENSEC"|
-|00044754|..\..\..\hal\pwm.c|"..\\..\\..\\hal\\pwm.c"|
-|00044887| ..\..\..\modules\pwr_mgmt.c|" ..\\..\\..\\modules\\pwr_mgmt.c"|
+|00044754|..\\..\\..\\hal\\pwm.c|"..\\\\..\\\\..\\\\hal\\\\pwm.c"|
+|00044887| ..\\..\\..\\modules\\pwr_mgmt.c|" ..\\\\..\\\\..\\\\modules\\\\pwr_mgmt.c"|
 |000448a4|MOUSRSLEEP|"MOUSRSLEEP"|
 |00044fbf| ContextManager|" ContextManager"|
 |00045003| ROBOTSTATEMONITOR|" ROBOTSTATEMONITOR"|
@@ -181,21 +181,21 @@
 |000468d3| StreamBat|" StreamBat"|
 |00046907| StreamDbg|" StreamDbg"|
 |0004693b| STREAMPOSE|" STREAMPOSE"|
-|00046acc|..\..\..\init\system.c|"..\\..\\..\\init\\system.c"|
+|00046acc|..\\..\\..\\init\\system.c|"..\\\\..\\\\..\\\\init\\\\system.c"|
 |00046aeb| System|" System"|
-|00046bfb| ..\..\..\init\system.c|" ..\\..\\..\\init\\system.c"|
+|00046bfb| ..\\..\\..\\init\\system.c|" ..\\\\..\\\\..\\\\init\\\\system.c"|
 |00046c4b| TailCtrl|" TailCtrl"|
-|000471ac|..\..\..\hal\uart_link.c|"..\\..\\..\\hal\\uart_link.c"|
-|00047328|..\..\..\hal\uart_link.c|"..\\..\\..\\hal\\uart_link.c"|
-|00047398|..\..\..\hal\uart_link.c|"..\\..\\..\\hal\\uart_link.c"|
-|0004797b| SYSTEM ERROR|" SYSTEM ERROR\n"|
+|000471ac|..\\..\\..\\hal\\uart_link.c|"..\\\\..\\\\..\\\\hal\\\\uart_link.c"|
+|00047328|..\\..\\..\\hal\\uart_link.c|"..\\\\..\\\\..\\\\hal\\\\uart_link.c"|
+|00047398|..\\..\\..\\hal\\uart_link.c|"..\\\\..\\\\..\\\\hal\\\\uart_link.c"|
+|0004797b| SYSTEM ERROR|" SYSTEM ERROR\\n"|
 |00047e9b| IDLE|" IDLE"|
 |00047f6f| VirtualTof|" VirtualTof"|
 |00048397| Watchdog|" Watchdog"|
 |00049104|Tmr Svc|"Tmr Svc"|
 |000491a0|YAWCTRL|"YAWCTRL"|
 |000491cf| YAWRATECTRL|" YAWRATECTRL"|
-|0004949f|STM ERR|"STM ERR\n"|
+|0004949f|STM ERR|"STM ERR\\n"|
 |0004a250|ames10EnticeGameE|"ames10EnticeGameE"|
 |0004a262|N5Games10WanderGameE|"N5Games10WanderGameE"|
 |0004a277|N5Games11MousrOnGameE|"N5Games11MousrOnGameE"|
@@ -263,32 +263,32 @@
 |0004ba32|LowBatt|"LowBatt"|
 |0004ba3c|BatMon|"BatMon"|
 |0004ba44|No crash log.|"No crash log."|
-|0004ba54|C:\Keil_v5\ARM\Pack\NordicSemiconductor\nRF5_SDK_12.1.0_0d23e2a\components\ble\common\ble_conn_state.c|"C:\\Keil_v5\\ARM\\Pack\\NordicSemiconductor\\nRF5_SDK_12.1.0_0d23e2a\\components\\ble\\common\\ble_conn_state.c"|
-|0004babc|C:\Keil_v5\ARM\Pack\NordicSemiconductor\nRF5_SDK_12.1.0_0d23e2a\components\libraries\uart\app_uart_fifo.c|"C:\\Keil_v5\\ARM\\Pack\\NordicSemiconductor\\nRF5_SDK_12.1.0_0d23e2a\\components\\libraries\\uart\\app_uart_fifo.c"|
-|0004bb28|C:\Keil_v5\ARM\Pack\NordicSemiconductor\nRF5_SDK_12.1.0_0d23e2a\components\softdevice\common\softdevice_handler\softdevice_handler.c|"C:\\Keil_v5\\ARM\\Pack\\NordicSemiconductor\\nRF5_SDK_12.1.0_0d23e2a\\components\\softdevice\\common\\softdevice_handler\\softdevice_handler.c"|
-|0004ecfc|ERR: DIV-BY-ZERO|"ERR: DIV-BY-ZERO\n"|
-|0004ed10|ERR: UNALIGN ACC|"ERR: UNALIGN ACC\n"|
-|0004ed24|ERR: USAGE FAULT|"ERR: USAGE FAULT\n"|
-|0004ee97|=..\hal\motorT.cpp|"=..\\hal\\motorT.cpp"|
+|0004ba54|C:\\Keil_v5\\ARM\\Pack\\NordicSemiconductor\\nRF5_SDK_12.1.0_0d23e2a\\components\\ble\\common\\ble_conn_state.c|"C:\\\\Keil_v5\\\\ARM\\\\Pack\\\\NordicSemiconductor\\\\nRF5_SDK_12.1.0_0d23e2a\\\\components\\\\ble\\\\common\\\\ble_conn_state.c"|
+|0004babc|C:\\Keil_v5\\ARM\\Pack\\NordicSemiconductor\\nRF5_SDK_12.1.0_0d23e2a\\components\\libraries\\uart\\app_uart_fifo.c|"C:\\\\Keil_v5\\\\ARM\\\\Pack\\\\NordicSemiconductor\\\\nRF5_SDK_12.1.0_0d23e2a\\\\components\\\\libraries\\\\uart\\\\app_uart_fifo.c"|
+|0004bb28|C:\\Keil_v5\\ARM\\Pack\\NordicSemiconductor\\nRF5_SDK_12.1.0_0d23e2a\\components\\softdevice\\common\\softdevice_handler\\softdevice_handler.c|"C:\\\\Keil_v5\\\\ARM\\\\Pack\\\\NordicSemiconductor\\\\nRF5_SDK_12.1.0_0d23e2a\\\\components\\\\softdevice\\\\common\\\\softdevice_handler\\\\softdevice_handler.c"|
+|0004ecfc|ERR: DIV-BY-ZERO|"ERR: DIV-BY-ZERO\\n"|
+|0004ed10|ERR: UNALIGN ACC|"ERR: UNALIGN ACC\\n"|
+|0004ed24|ERR: USAGE FAULT|"ERR: USAGE FAULT\\n"|
+|0004ee97|=..\\hal\\motorT.cpp|"=..\\\\hal\\\\motorT.cpp"|
 |0004f8b4|extern_pub != NULL|"extern_pub != NULL"|
 |0004f8cc|len-sizeof(extern_pub_id) == extern_pub->getItemSize()|"len-sizeof(extern_pub_id) == extern_pub->getItemSize()"|
 |0004f988|len >= sizeof(global_id)+1|"len >= sizeof(global_id)+1"|
-|0004f9a4|..\hal\uart.cpp|"..\\hal\\uart.cpp"|
+|0004f9a4|..\\hal\\uart.cpp|"..\\\\hal\\\\uart.cpp"|
 |0004f9b4|msg[len-1] == 0|"msg[len-1] == 0"|
 |0004f9c4|pub != NULL|"pub != NULL"|
 |0004fa18|len == sizeof(uint16_t)|"len == sizeof(uint16_t)"|
-|0004fa30|..\hal\uart.cpp|"..\\hal\\uart.cpp"|
+|0004fa30|..\\hal\\uart.cpp|"..\\\\hal\\\\uart.cpp"|
 |0004fa40|pub != NULL|"pub != NULL"|
 |0004fad4|this->external|"this->external"|
-|0004fae4|..\modules\multicast.cpp|"..\\modules\\multicast.cpp"|
+|0004fae4|..\\modules\\multicast.cpp|"..\\\\modules\\\\multicast.cpp"|
 |0004fb28|this->external|"this->external"|
-|0004fb38|..\modules\multicast.cpp|"..\\modules\\multicast.cpp"|
+|0004fb38|..\\modules\\multicast.cpp|"..\\\\modules\\\\multicast.cpp"|
 |0004fca4|this->currClients < this->maxClients|"this->currClients < this->maxClients"|
-|0004fccc|..\modules\multicast.cpp|"..\\modules\\multicast.cpp"|
+|0004fccc|..\\modules\\multicast.cpp|"..\\\\modules\\\\multicast.cpp"|
 |0004fce8|acknowledged|"acknowledged"|
-|00050d17| ERR: ASSERT(|" \nERR: ASSERT("|
-|00050d28|) failed|") failed\n"|
-|00050d63| ERR: DIE called|" \nERR: DIE called\n"|
+|00050d17| ERR: ASSERT(|" \\nERR: ASSERT("|
+|00050d28|) failed|") failed\\n"|
+|00050d63| ERR: DIE called|" \\nERR: DIE called\\n"|
 |000512fc|0123456789abcdef|"0123456789abcdef"|
 |00051310|0123456789ABCDEF|"0123456789ABCDEF"|
 |000516cb| actuators_raw|" actuators_raw"|
@@ -296,11 +296,11 @@
 |000516ec|encoder_raw_counts|"encoder_raw_counts"|
 |00051700|sound_engine|"sound_engine"|
 |00051710|BROKER|"BROKER"|
-|000518cc|, line %u|", line %u\n"|
+|000518cc|, line %u|", line %u\\n"|
 |00052507| In task |" In task "|
-|00052514|,ERR: malloc|",\nERR: malloc\n"|
+|00052514|,ERR: malloc|",\\nERR: malloc\\n"|
 |0005257f| In task |" In task "|
-|0005258c|,ERR: stack ovf|",\nERR: stack ovf\n"|
+|0005258c|,ERR: stack ovf|",\\nERR: stack ovf\\n"|
 |00054eac|sound|"sound"|
 |00054eb4|uartInTaskDef|"uartInTaskDef"|
 |00054ec4|uartOutTaskDef|"uartOutTaskDef"|
