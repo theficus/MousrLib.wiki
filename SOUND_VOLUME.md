@@ -1,6 +1,6 @@
 SOUND_VOLUME sets the speaker output volume on Mousr
 
-# SOUND_MOUSR structure
+# SOUND_VOLUME structure
 | Byte(s) | Data Type | Value | Note |
 |---------|-----------|-------|------|
 | 1       | Byte      | Always 0x30
