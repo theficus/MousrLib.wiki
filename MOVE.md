@@ -12,4 +12,5 @@ MOVE instructs Mousr to move in a direction
 
 # Notes
 0 degrees is a "north" heading
+
 To reset heading, send a [[RESET_HEADING]] command
