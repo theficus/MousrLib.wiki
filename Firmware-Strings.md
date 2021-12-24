@@ -1,3 +1,4 @@
+
 |Address|Text|Raw text|
 |-------|----|--------|
 |0001fd90|..\..\..\drivers\LSM6DSL.c|"..\\..\\..\\drivers\\LSM6DSL.c"|
@@ -297,8 +298,7 @@
 |00051710|BROKER|"BROKER"|
 |000518cc|, line %u|", line %u\n"|
 |00052507| In task |" In task "|
-|00052514|,ERR: malloc
-||",\nERR: malloc\n"|
+|00052514|,ERR: malloc|",\nERR: malloc\n"|
 |0005257f| In task |" In task "|
 |0005258c|,ERR: stack ovf|",\nERR: stack ovf\n"|
 |00054eac|sound|"sound"|
