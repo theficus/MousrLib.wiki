@@ -67,7 +67,7 @@ The following commands can be sent to Mousr:
 | [[INITIALIZE_DEVICE]] | 0x1c | 28 | ??
 | [[FLIP_ROBOT]] | 0x1f | 32 | Type 1 | Flips robot | NOOP unless Mousr is upside down
 | [[CFG\_DRIVER_ASSIST]] | 0x29 | 41 | Type 2 | Configures driver assist options
-| [[TUTORIAL_STEP]] | 0x2d | 45 | ??
+| [[TUTORIAL_STEP]] | 0x2d | 45 | Type 2 | Executes a pre-programmed tutorial step
 | [[CMD\_SET_TIME]] | 0x2e | 46 | ??
 | [[INVALID]] | 0x64 | 100 | ??
 
