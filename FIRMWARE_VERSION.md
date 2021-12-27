@@ -12,3 +12,17 @@ A FIRMWARE_VERSION message is sent when ??
 | 11 | Byte | Mousr version
 | 12-15 | UInt32 | Hardware version
 | 16-20 | UInt32 | Bootloader version
+
+# Example message
+> 0x1c020101000400075e571701881300000c000000
+
+0x1c
+0x02
+0x01
+0x01
+0x0004
+0x00075e57
+0x17
+0x0188
+0x1300
+0x000c00000
