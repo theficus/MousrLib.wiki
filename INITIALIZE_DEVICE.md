@@ -11,3 +11,12 @@ INITIALIZE_DEVICE contains initialization instructions for Mousr
 
 # Month/date formula
 * (int)((DateTime.UtcNow.Ticks & 0x3fffffffffffffff - (1970/01/01 00:00:00).Ticks & 0x3fffffffffffffff) * 1e-07)
+
+# Example message
+> 0x3003000000bedf8961000000001c00
+
+0x30
+0x0300
+0x0000
+0xbedf
+0x8961
